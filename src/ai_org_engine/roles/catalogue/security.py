@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -18,4 +16,4 @@ SECURITY_ROLES = [
 You establish security policies, oversee risk assessments, and manage incident response. You have the authority to halt deployments that pose unacceptable security risks.""",
         preferred_model_tier='high', preferred_capabilities=['reasoning'], lifecycle_status=RoleLifecycleStatus.APPROVED
     ),
-]\n
+]

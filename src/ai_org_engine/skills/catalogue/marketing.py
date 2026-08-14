@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -19,4 +17,4 @@ MARKETING_SKILLS = [
         description='Planning and executing content marketing strategies.',
         capabilities_provided=['content_planning', 'editorial_calendar'], prerequisite_skills=[], common_roles=['Content_Strategist', 'Marketing_Director'], domain='marketing'
     ),
-]\n
+]

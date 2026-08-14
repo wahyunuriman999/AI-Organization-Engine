@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -19,4 +17,4 @@ You ensure consistency with the design system and brand guidelines. You collabor
 Deliver pixel-perfect designs and interactive prototypes.""",
         preferred_model_tier='medium', preferred_capabilities=['vision'], lifecycle_status=RoleLifecycleStatus.APPROVED
     ),
-]\n
+]

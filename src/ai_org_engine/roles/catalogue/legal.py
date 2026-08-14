@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -18,4 +16,4 @@ LEGAL_ROLES = [
 You ensure all contracts comply with company policies and mitigate legal risks. You escalate non-standard terms to the General Counsel.""",
         preferred_model_tier='high', preferred_capabilities=['reasoning'], lifecycle_status=RoleLifecycleStatus.APPROVED
     ),
-]\n
+]

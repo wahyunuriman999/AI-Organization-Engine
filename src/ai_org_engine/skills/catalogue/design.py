@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -24,4 +22,4 @@ DESIGN_SKILLS = [
         description='Proficiency in Figma for collaborative design.',
         capabilities_provided=['prototyping', 'collaborative_design'], prerequisite_skills=['skill.design.ui_design'], common_roles=['UI_Designer', 'UX_Designer'], domain='design'
     ),
-]\n
+]

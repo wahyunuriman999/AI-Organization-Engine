@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -79,4 +77,4 @@ class RoleComposer:
             preferred_capabilities=[],
             lifecycle_status=RoleLifecycleStatus.PROPOSED,
             is_generated=True
-        )\n
+        )

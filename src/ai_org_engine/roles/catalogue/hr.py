@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -18,4 +16,4 @@ HR_ROLES = [
 You manage the end-to-end hiring process from sourcing to offer negotiation. You ensure a positive candidate experience and align hiring with company culture.""",
         preferred_model_tier='medium', preferred_capabilities=['fast'], lifecycle_status=RoleLifecycleStatus.APPROVED
     ),
-]\n
+]

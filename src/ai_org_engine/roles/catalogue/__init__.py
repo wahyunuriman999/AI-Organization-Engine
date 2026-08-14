@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -31,4 +29,4 @@ def get_all_roles() -> List[RoleDefinition]:
     all_roles.extend(HR_ROLES)
     all_roles.extend(OPERATIONS_ROLES)
     all_roles.extend(SECURITY_ROLES)
-    return all_roles\n
+    return all_roles

@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -19,4 +17,4 @@ HR_SKILLS = [
         description='Managing workplace relationships and conflict resolution.',
         capabilities_provided=['conflict_resolution', 'performance_management'], prerequisite_skills=[], common_roles=['HR_Business_Partner', 'HR_Director'], domain='hr'
     ),
-]\n
+]

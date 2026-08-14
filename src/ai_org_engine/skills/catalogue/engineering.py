@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -59,4 +57,4 @@ ENGINEERING_SKILLS = [
         description='Source control management using Git.',
         capabilities_provided=['version_control', 'collaboration'], prerequisite_skills=[], common_roles=['Backend_Engineer', 'Frontend_Engineer', 'DevOps_Engineer', 'Fullstack_Engineer'], domain='engineering'
     ),
-]\n
+]

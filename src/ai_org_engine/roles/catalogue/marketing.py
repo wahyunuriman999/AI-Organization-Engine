@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -18,4 +16,4 @@ MARKETING_ROLES = [
 You align content with SEO strategies and brand messaging. You ensure all content is high-quality and tailored to the target audience.""",
         preferred_model_tier='medium', preferred_capabilities=['fast'], lifecycle_status=RoleLifecycleStatus.APPROVED
     ),
-]\n
+]

@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -55,4 +53,4 @@ class SkillRegistry:
     def bulk_register(self, skills: List[SkillDefinition]) -> None:
         """Register multiple skills at once."""
         for skill in skills:
-            self.register(skill)\n
+            self.register(skill)

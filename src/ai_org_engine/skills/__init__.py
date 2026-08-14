@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -11,4 +9,4 @@ from .skill_registry import SkillRegistry
 from .skill_matcher import SkillMatcher
 from .skill_taxonomy import SkillTaxonomy
 
-__all__ = ["SkillDefinition", "SkillRegistry", "SkillMatcher", "SkillTaxonomy"]\n
+__all__ = ["SkillDefinition", "SkillRegistry", "SkillMatcher", "SkillTaxonomy"]

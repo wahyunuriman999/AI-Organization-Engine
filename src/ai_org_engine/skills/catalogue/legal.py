@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -19,4 +17,4 @@ LEGAL_SKILLS = [
         description='Knowledge of GDPR and data protection laws.',
         capabilities_provided=['privacy_compliance', 'data_auditing'], prerequisite_skills=[], common_roles=['Privacy_Officer', 'Compliance_Officer'], domain='legal'
     ),
-]\n
+]

@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -28,4 +26,4 @@ def get_all_skills() -> List[SkillDefinition]:
     all_skills.extend(LEGAL_SKILLS)
     all_skills.extend(HR_SKILLS)
     all_skills.extend(OPERATIONS_SKILLS)
-    return all_skills\n
+    return all_skills

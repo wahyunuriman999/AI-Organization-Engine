@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -11,4 +9,4 @@ from .role_registry import RoleRegistry
 from .role_composer import RoleComposer
 from .role_validator import RoleValidator
 
-__all__ = ["RoleDefinition", "RoleLevel", "RoleLifecycleStatus", "RoleRegistry", "RoleComposer", "RoleValidator"]\n
+__all__ = ["RoleDefinition", "RoleLevel", "RoleLifecycleStatus", "RoleRegistry", "RoleComposer", "RoleValidator"]

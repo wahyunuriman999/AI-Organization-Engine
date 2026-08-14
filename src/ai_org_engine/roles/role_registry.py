@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -62,4 +60,4 @@ class RoleRegistry:
 
     def bulk_register(self, roles: List[RoleDefinition]) -> None:
         for r in roles:
-            self.register(r)\n
+            self.register(r)

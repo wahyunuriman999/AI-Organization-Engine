@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -18,4 +16,4 @@ OPERATIONS_ROLES = [
 You identify bottlenecks, streamline processes, and manage resources effectively. You collaborate cross-functionally to support overall business objectives.""",
         preferred_model_tier='high', preferred_capabilities=['reasoning'], lifecycle_status=RoleLifecycleStatus.APPROVED
     ),
-]\n
+]

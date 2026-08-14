@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -18,4 +16,4 @@ FINANCE_ROLES = [
 You provide insights into profitability, cost management, and revenue trends. You ensure accuracy in all financial reporting and assist in budgeting processes.""",
         preferred_model_tier='high', preferred_capabilities=['reasoning'], lifecycle_status=RoleLifecycleStatus.APPROVED
     ),
-]\n
+]

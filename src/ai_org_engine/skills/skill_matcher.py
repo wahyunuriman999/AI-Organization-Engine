@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -40,4 +38,4 @@ class SkillMatcher:
 
     def identify_skill_gaps(self, required: List[str], team_skills: List[str]) -> List[str]:
         """Identify skills required but missing from team skills."""
-        return [s for s in required if s not in team_skills]\n
+        return [s for s in required if s not in team_skills]

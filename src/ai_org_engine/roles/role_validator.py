@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -45,4 +43,4 @@ class RoleValidator:
         res4 = self.validate_hierarchy(role, role_registry)
         
         errors = res1.errors + res2.errors + res3.errors + res4.errors
-        return ValidationResult(len(errors) == 0, errors)\n
+        return ValidationResult(len(errors) == 0, errors)

@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -19,4 +17,4 @@ PRODUCT_SKILLS = [
         description='Agile development methodologies and Scrum framework.',
         capabilities_provided=['sprint_planning', 'scrum_mastery'], prerequisite_skills=[], common_roles=['Product_Owner', 'Product_Manager'], domain='product'
     ),
-]\n
+]

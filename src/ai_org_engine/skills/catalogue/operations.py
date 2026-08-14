@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -19,4 +17,4 @@ OPERATIONS_SKILLS = [
         description='Managing end-to-end supply chain operations.',
         capabilities_provided=['inventory_management', 'vendor_negotiation'], prerequisite_skills=[], common_roles=['Supply_Chain_Manager', 'Operations_Manager'], domain='operations'
     ),
-]\n
+]

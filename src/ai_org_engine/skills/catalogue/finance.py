@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -19,4 +17,4 @@ FINANCE_SKILLS = [
         description='Creating budgets and financial forecasts.',
         capabilities_provided=['budget_creation', 'forecasting'], prerequisite_skills=['skill.finance.financial_analysis'], common_roles=['Budget_Controller', 'CFO'], domain='finance'
     ),
-]\n
+]

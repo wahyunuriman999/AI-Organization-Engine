@@ -1,12 +1,10 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
 # Copyright (c) 2024-2026 Wahyu Nur Iman. 
 # All rights reserved.
 # ==========================================
-from typing import List, Dict
+from typing import Any, List, Dict, Optional
 
 class SkillTaxonomy:
     """Taxonomy tree for organizing skills."""
@@ -41,4 +39,4 @@ class SkillTaxonomy:
         for s in self.registry.list_all():
             if q in s.category.lower():
                 matched.add(s)
-        return list(matched)\n
+        return list(matched)

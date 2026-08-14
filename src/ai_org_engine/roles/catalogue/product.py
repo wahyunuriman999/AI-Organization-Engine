@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -19,4 +17,4 @@ Your goal is to maximize value delivered to the user while aligning with busines
 You communicate requirements clearly to engineering and design teams.""",
         preferred_model_tier='high', preferred_capabilities=['reasoning'], lifecycle_status=RoleLifecycleStatus.APPROVED
     ),
-]\n
+]

@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -19,4 +17,4 @@ You work closely with Frontend Engineers and Data Engineers to ensure seamless d
 You escalate architectural decisions to the Tech Lead or Engineering Manager.""",
         preferred_model_tier='medium', preferred_capabilities=['coding', 'fast'], lifecycle_status=RoleLifecycleStatus.APPROVED, reports_to='eng.tech_lead'
     ),
-]\n
+]

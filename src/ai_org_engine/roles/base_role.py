@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -48,4 +46,4 @@ class RoleDefinition:
     is_generated: bool = False
     parent_role_id: Optional[str] = None
     reports_to: Optional[str] = None
-    direct_reports: List[str] = field(default_factory=list)\n
+    direct_reports: List[str] = field(default_factory=list)

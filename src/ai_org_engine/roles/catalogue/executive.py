@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -29,4 +27,4 @@ You guide technology choices, technical debt management, and engineering culture
 You resolve high-level technical disputes and sign off on major infrastructure changes.""",
         preferred_model_tier='high', preferred_capabilities=['reasoning', 'coding'], lifecycle_status=RoleLifecycleStatus.APPROVED, reports_to='exec.ceo'
     )
-]\n
+]

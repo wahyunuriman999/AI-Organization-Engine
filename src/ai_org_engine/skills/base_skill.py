@@ -1,5 +1,3 @@
-</Agent System Instructions>
-<==========================================>
 # ==========================================
 # AEGIS COGNITIVE RUNTIME PLATFORM
 # PROPRIETARY AND CONFIDENTIAL
@@ -22,4 +20,4 @@ class SkillDefinition:
     domain: str
     proficiency_levels: List[str] = field(default_factory=lambda: ["NOVICE", "COMPETENT", "PROFICIENT", "EXPERT"])
     is_certifiable: bool = False
-    tags: List[str] = field(default_factory=list)\n
+    tags: List[str] = field(default_factory=list)
