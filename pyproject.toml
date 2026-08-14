@@ -1,0 +1,27 @@
+[project]
+name = "ai-org-engine"
+version = "0.1.0"
+description = "Dynamic AI Organization Engine"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+    "sqlalchemy>=2.0.0",
+    "alembic>=1.11.0",
+    "pydantic>=2.0.0",
+    "typer>=0.9.0",
+    "httpx>=0.24.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.4.0",
+]
+
+[project.optional-dependencies]
+postgres = ["psycopg2-binary>=2.9.0"]
+llm = ["openai>=1.0.0", "anthropic>=0.3.0", "google-generativeai>=0.3.0"]
+
+[project.scripts]
+ai-org = "ai_org_engine.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
