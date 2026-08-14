@@ -1,3 +1,10 @@
+# ==========================================
+# AEGIS COGNITIVE RUNTIME PLATFORM
+# PROPRIETARY AND CONFIDENTIAL
+# Copyright (c) 2024-2026 Wahyu Nur Iman. 
+# All rights reserved.
+# ==========================================
+
 """Fix skill IDs: add 'skill.' prefix to all skill IDs and prerequisite references."""
 import os
 import re

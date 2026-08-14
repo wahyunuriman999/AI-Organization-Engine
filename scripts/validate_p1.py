@@ -1,3 +1,10 @@
+# ==========================================
+# AEGIS COGNITIVE RUNTIME PLATFORM
+# PROPRIETARY AND CONFIDENTIAL
+# Copyright (c) 2024-2026 Wahyu Nur Iman. 
+# All rights reserved.
+# ==========================================
+
 """P1 Full Validation: Catalogues + Engines + Contracts"""
 import sys
 sys.path.insert(0, 'src')
