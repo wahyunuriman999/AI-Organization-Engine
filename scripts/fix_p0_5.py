@@ -1,3 +1,10 @@
+# ==========================================
+# AEGIS COGNITIVE RUNTIME PLATFORM
+# PROPRIETARY AND CONFIDENTIAL
+# Copyright (c) 2024-2026 Wahyu Nur Iman. 
+# All rights reserved.
+# ==========================================
+
 """
 P0.5 Fix: Remove literal \\n from source files.
 The generator script wrote literal backslash-n instead of actual newlines.

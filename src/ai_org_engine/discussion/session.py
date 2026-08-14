@@ -32,6 +32,20 @@ class Discussion:
     project_id: str
     status: DiscussionStatus
 
+
+@dataclass
+class DiscussionResult:
+    """Top-level result returned after a full discussion session completes."""
+    discussion_id: str
+    topic: str
+    status: DiscussionStatus
+    decision: str
+    rationale: str
+    consensus_level: float
+    authority_used: str
+    escalated: bool
+    veto_exercised: bool = False
+
 class DiscussionEngine:
     """Main discussion orchestrator."""
     

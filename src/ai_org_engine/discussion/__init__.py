@@ -10,7 +10,7 @@ from .session import DiscussionEngine, DiscussionSession, DiscussionResult, Disc
 from .proposal import ProposalPhase, Proposal
 from .challenge import ChallengePhase, Challenge
 from .review_phase import ReviewPhase, ReviewSummary, ArgumentEvaluation
-from .decision import DecisionPhase, DecisionResult, Decision
+from .decision import DecisionPhase, DecisionResult
 from .escalation import EscalationHandler, EscalationResult
 from .conflict import ConflictResolver, Conflict, Resolution
 
@@ -28,7 +28,6 @@ __all__ = [
     "ArgumentEvaluation",
     "DecisionPhase",
     "DecisionResult",
-    "Decision",
     "EscalationHandler",
     "EscalationResult",
     "ConflictResolver",

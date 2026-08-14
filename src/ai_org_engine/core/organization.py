@@ -12,7 +12,7 @@ from dataclasses import dataclass, field
 from enum import Enum
 import uuid
 
-from ..persistence.events import EventBus, Event
+from ..persistence.events import EventBus, Event, EventType
 from ..models import Project, ProjectStatus
 from ..roles import RoleDefinition
 from ..skills import SkillRegistry
@@ -70,9 +70,18 @@ class OrganizationEngine:
         # 3. Discover roles
         candidate_roles = await self._discover_roles(capabilities.capabilities)
         
-        # 4. Optimize workforce
-        team_spec = await self.workforce_optimizer.optimize(capabilities.capabilities, candidate_roles, project)
-        await self.event_bus.publish(Event("team_formed", project.id, data={"team_spec": team_spec}))
+        # 4. Optimize workforce (synchronous deterministic)
+        cap_names = [c.name for c in capabilities.capabilities]
+        project_context = {
+            'risk_level': capabilities.risk_level,
+            'complexity': capabilities.complexity,
+        }
+        team_spec = self.workforce_optimizer.optimize(cap_names, candidate_roles, project_context)
+        await self.event_bus.publish(Event(
+            event_type=EventType.TEAM_FORMED,
+            source='organization_engine',
+            project_id=project.id
+        ))
         
         # 5. Build team
         team = await self.team_builder.assemble(team_spec)

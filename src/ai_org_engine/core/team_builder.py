@@ -8,7 +8,7 @@
 
 from typing import List, Any
 from dataclasses import dataclass
-from .workforce_optimizer import TeamSpecification
+from .workforce_optimizer import OptimizationResult
 from ..roles import RoleDefinition
 
 @dataclass
@@ -25,10 +25,10 @@ class Team:
 class TeamBuilder:
     """Assembles and manages teams."""
     
-    async def assemble(self, spec: TeamSpecification) -> Team:
+    async def assemble(self, spec: OptimizationResult) -> Team:
         """Creates Team, assigns roles, sets up reporting lines."""
         members = []
-        for role in spec.core_roles:
+        for role in spec.selected_roles:
             members.append(TeamMember(role=role, is_leader=(role == spec.leadership_role)))
             
         import uuid

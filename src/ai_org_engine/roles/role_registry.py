@@ -26,7 +26,8 @@ class RoleRegistry:
         return [r for r in self._roles.values() if skill_id in r.required_skills]
 
     def find_by_department(self, department: str) -> List[RoleDefinition]:
-        return [r for r in self._roles.values() if r.department == department]
+        dept_lower = department.lower()
+        return [r for r in self._roles.values() if r.department.lower() == dept_lower]
 
     def search(self, query: str) -> List[RoleDefinition]:
         q = query.lower()

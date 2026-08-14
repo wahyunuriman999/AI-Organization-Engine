@@ -8,7 +8,7 @@
 
 from .organization import OrganizationEngine
 from .capability_engine import CapabilityEngine, CapabilityAnalysis, Capability, CapabilityGap
-from .workforce_optimizer import WorkforceOptimizer, TeamSpecification
+from .workforce_optimizer import WorkforceOptimizer, OptimizationResult, RiskLevel, RejectedCandidate
 from .team_builder import TeamBuilder
 from .task_engine import TaskEngine
 from .execution import ExecutionEngine, ExecutionResult
@@ -21,10 +21,13 @@ __all__ = [
     "Capability",
     "CapabilityGap",
     "WorkforceOptimizer",
-    "TeamSpecification",
+    "OptimizationResult",
+    "RiskLevel",
+    "RejectedCandidate",
     "TeamBuilder",
     "TaskEngine",
     "ExecutionEngine",
     "ExecutionResult",
     "ReviewEngine",
 ]
+

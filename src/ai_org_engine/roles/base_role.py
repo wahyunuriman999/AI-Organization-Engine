@@ -17,10 +17,15 @@ class RoleLevel(Enum):
     JUNIOR = 6
 
 class RoleLifecycleStatus(Enum):
-    DRAFT = "DRAFT"
+    """Role lifecycle: PROPOSED → DRAFT → VALIDATED → APPROVED → ACTIVE → INACTIVE → DEPRECATED → ARCHIVED"""
     PROPOSED = "PROPOSED"
+    DRAFT = "DRAFT"
+    VALIDATED = "VALIDATED"
     APPROVED = "APPROVED"
+    ACTIVE = "ACTIVE"
+    INACTIVE = "INACTIVE"
     DEPRECATED = "DEPRECATED"
+    ARCHIVED = "ARCHIVED"
 
 @dataclass
 class RoleDefinition:
