@@ -10,7 +10,7 @@ from dataclasses import dataclass, field
 from typing import List, Dict, Optional, Any
 from enum import Enum
 import uuid
-from datetime import datetime
+from datetime import datetime, timezone
 
 class MemoryType(Enum):
     PROJECT = 'PROJECT'
@@ -33,7 +33,7 @@ class MemoryEntry:
     project_id: Optional[str] = None
     organization_id: Optional[str] = None
     relevance_score: float = 1.0
-    created_at: str = field(default_factory=lambda: datetime.utcnow().isoformat())
+    created_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     metadata: Dict[str, Any] = field(default_factory=dict)
 
 @dataclass

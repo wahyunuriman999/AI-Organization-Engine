@@ -6,7 +6,7 @@
 # ==========================================
 from dataclasses import dataclass, field
 from typing import List, Dict, Optional, Any
-from datetime import datetime
+from datetime import datetime, timezone
 import uuid
 from .execution_context import ExecutionContext, ExecutionCheckpoint
 
@@ -16,7 +16,7 @@ class RuntimeEvent:
     execution_id: str = ''
     event_type: str = ''  # 'task_started', 'task_completed', 'task_blocked', 'role_added', 'role_removed'
     payload: Dict[str, Any] = field(default_factory=dict)
-    timestamp: str = field(default_factory=lambda: datetime.utcnow().isoformat())
+    timestamp: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
 
 class ExecutionRuntime:
     """P6: Organization Execution Runtime.

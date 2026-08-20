@@ -8,7 +8,7 @@ from dataclasses import dataclass, field
 from typing import List, Dict, Optional, Any
 from enum import Enum
 import uuid
-from datetime import datetime
+from datetime import datetime, timezone
 
 class ExecutionState(Enum):
     INITIALIZING = 'INITIALIZING'
@@ -23,7 +23,7 @@ class ExecutionCheckpoint:
     id: str = field(default_factory=lambda: str(uuid.uuid4()))
     execution_id: str = ''
     state_snapshot: Dict[str, Any] = field(default_factory=dict)
-    created_at: str = field(default_factory=lambda: datetime.utcnow().isoformat())
+    created_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     reason: str = ''
 
 @dataclass
@@ -47,7 +47,7 @@ class ExecutionContext:
         if self.state not in [ExecutionState.RUNNING]:
             raise ValueError(f'Cannot pause from state: {self.state}')
         self.state = ExecutionState.PAUSED
-        self.paused_at = datetime.utcnow().isoformat()
+        self.paused_at = datetime.now(timezone.utc).isoformat()
         checkpoint = ExecutionCheckpoint(
             execution_id=self.id,
             state_snapshot={
@@ -71,11 +71,11 @@ class ExecutionContext:
         if self.state != ExecutionState.INITIALIZING:
             raise ValueError('Can only start from INITIALIZING')
         self.state = ExecutionState.RUNNING
-        self.started_at = datetime.utcnow().isoformat()
+        self.started_at = datetime.now(timezone.utc).isoformat()
     
     def complete(self) -> None:
         self.state = ExecutionState.COMPLETED
-        self.completed_at = datetime.utcnow().isoformat()
+        self.completed_at = datetime.now(timezone.utc).isoformat()
     
     def mark_restructuring(self) -> None:
         if self.state == ExecutionState.RUNNING:

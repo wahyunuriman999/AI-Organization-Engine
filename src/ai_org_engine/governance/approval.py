@@ -5,7 +5,7 @@
 # All rights reserved.
 # ==========================================
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import List, Any, Optional
 from enum import Enum
 
@@ -42,7 +42,7 @@ class ApprovalEngine:
             required_approvers=[],
             current_approvals=[],
             status='PENDING',
-            created_at=datetime.utcnow()
+            created_at=datetime.now(timezone.utc)
         )
         self.requests[req.id] = req
         return req

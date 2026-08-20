@@ -11,7 +11,7 @@ from enum import Enum
 from dataclasses import dataclass, field
 from typing import List, Dict, Optional, Any
 import uuid
-from datetime import datetime
+from datetime import datetime, timezone
 
 class OrganizationStatus(Enum):
     FORMING = 'FORMING'
@@ -54,7 +54,7 @@ class Organization:
     complexity: str = 'MEDIUM'
     risk_level: str = 'MEDIUM'
     departments: List['Department'] = field(default_factory=list)
-    created_at: str = field(default_factory=lambda: datetime.utcnow().isoformat())
+    created_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     metadata: Dict[str, Any] = field(default_factory=dict)
     
     def transition_to(self, new_status: OrganizationStatus) -> None:
@@ -78,7 +78,7 @@ class OrganizationVersion:
     structure_snapshot: Dict[str, Any] = field(default_factory=dict)
     reason_for_change: str = ''
     changed_by: Optional[str] = None
-    changed_at: str = field(default_factory=lambda: datetime.utcnow().isoformat())
+    changed_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
 
 @dataclass
 class Department:
@@ -113,7 +113,7 @@ class RoleInstance:
     authority_grants: List['AuthorityGrant'] = field(default_factory=list)
     skill_assignments: List['SkillAssignment'] = field(default_factory=list)
     work_assignments: List['WorkAssignment'] = field(default_factory=list)
-    created_at: str = field(default_factory=lambda: datetime.utcnow().isoformat())
+    created_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     metadata: Dict[str, Any] = field(default_factory=dict)
 
 @dataclass
@@ -141,7 +141,7 @@ class ReportingRelationship:
     subordinate_role_instance_id: str = ''
     superior_role_instance_id: str = ''
     relationship_type: ReportingRelationshipType = ReportingRelationshipType.DIRECT
-    effective_from: str = field(default_factory=lambda: datetime.utcnow().isoformat())
+    effective_from: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     effective_until: Optional[str] = None
 
 @dataclass

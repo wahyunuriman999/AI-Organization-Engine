@@ -5,7 +5,7 @@
 # All rights reserved.
 # ==========================================
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import List, Any
 
 @dataclass
@@ -31,7 +31,7 @@ class AuditEngine:
     def log_action(self, actor: Any, action: str, target: Any, result: str, authority_used: str) -> AuditEntry:
         entry = AuditEntry(
             id=f'audit_{len(self.entries)}',
-            timestamp=datetime.utcnow(),
+            timestamp=datetime.now(timezone.utc),
             actor_id=getattr(actor, 'id', 'unknown'),
             action=action,
             target=str(target),
