@@ -78,7 +78,7 @@ python scripts/validate_p1.py
 | Phase | Description | Domain Logic | API | Tests |
 |---|---|---|---|---|
 | P0 | Repository Integrity | ✅ | ✅ | ✅ |
-| P1 | Engine Functionalization (72 roles, 114 skills) | ✅ | ✅ | ✅ 35/35 |
+| P1 | Engine Functionalization (72 roles, 114 skills) | ✅ | ✅ | ✅ 112/112 |
 | P2 | Organization Domain Model | ✅ | ✅ | ✅ |
 | P3 | Organization Formation Engine (9-gate validation) | ✅ | ✅ | ✅ |
 | P4 | MCO Optimizer | ✅ | — | ✅ |
@@ -86,11 +86,13 @@ python scripts/validate_p1.py
 | P6 | Execution Runtime (pause/resume/checkpoint) | ✅ | — | ✅ |
 | P7 | Dynamic Reorganization | ✅ | — | ✅ |
 | P8 | Institutional Memory (10-type, cross-project learning) | ✅ | — | ✅ |
-| P9 | E2E Validation + Persistence + CI/CD | ✅ | ✅ | ✅ |
+| P9 | E2E Validation + Persistence + CI/CD | ✅ | ✅ | ✅ 112/112 |
 | LLM | Real provider integration (Anthropic/OpenAI/Google/Ollama) | ✅ | ✅ | ✅ |
 | Security | CORS, AuthMiddleware, no hardcoded secrets | ✅ | ✅ | — |
 
 ## Key Principles
+
+[![CI Status](https://github.com/wahyunuriman999/AI-Organization-Engine/actions/workflows/ci.yml/badge.svg)](https://github.com/wahyunuriman999/AI-Organization-Engine/actions)
 
 1. **Organization = Living Entity** — not a set of agents
 2. **Role ≠ RoleInstance** — RoleDefinition is a template; RoleInstance is a deployment
