@@ -2,19 +2,28 @@
 
 ![AI Organization OS Hero Image](docs/images/hero.jpg)
 
-```text
-                    AI ORGANIZATION OS
-
-                         ORGANIZATION
-                              │
-              ┌───────────────┼───────────────┐
-              │               │               │
-            TEAM            TEAM            TEAM
-              │               │               │
-        ┌─────┴─────┐   ┌─────┴─────┐   ┌─────┴─────┐
-       ROLE        ROLE ROLE        ROLE ROLE        ROLE
-        │           │    │           │    │           │
-     Agent       Agent Agent       Agent Agent       Agent
+```mermaid
+mindmap
+  root((AI Org Engine))
+    Intelligence Layer
+      LLM Provider Ecosystem
+      Institutional Memory
+      MCO Optimizer
+      Authority Graph
+    Organization Core
+      Capability Engine
+      Team Builder
+      Discussion Engine
+      Task Engine
+      Role & Skill Universe
+    Governance Framework
+      Approval Engine
+      Risk Engine
+      Escalation Engine
+    Foundation & APIs
+      FastAPI Layer
+      Event Bus
+      Persistence
 ```
 
 > Autonomous AI Organization OS — a living organizational system that understands objectives, forms competent teams, conducts structured decisions, executes work, and learns from every project.
