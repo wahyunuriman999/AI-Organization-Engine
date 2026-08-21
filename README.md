@@ -1,6 +1,24 @@
 # AI Organization Engine
 
+![AI Organization OS Hero Image](docs/images/hero.jpg)
+
+```text
+                    AI ORGANIZATION OS
+
+                         ORGANIZATION
+                              │
+              ┌───────────────┼───────────────┐
+              │               │               │
+            TEAM            TEAM            TEAM
+              │               │               │
+        ┌─────┴─────┐   ┌─────┴─────┐   ┌─────┴─────┐
+       ROLE        ROLE ROLE        ROLE ROLE        ROLE
+        │           │    │           │    │           │
+     Agent       Agent Agent       Agent Agent       Agent
+```
+
 > Autonomous AI Organization OS — a living organizational system that understands objectives, forms competent teams, conducts structured decisions, executes work, and learns from every project.
+
 
 ## Architecture
 
