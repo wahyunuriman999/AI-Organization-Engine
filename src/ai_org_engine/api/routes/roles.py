@@ -17,18 +17,25 @@ from ai_org_engine.roles.role_composer import RoleComposer
 
 router = APIRouter()
 
-
 def _role_to_response(role) -> RoleResponse:
+    # Ensure level and lifecycle_status are strings (using name or value)
+    level_str = role.level.name if hasattr(role.level, "name") else str(role.level)
+    if level_str.isdigit():
+        # Fallback to map digits to strings if needed, but let's just ensure it's a string
+        level_map = {"1": "JUNIOR", "2": "MID", "3": "SENIOR", "4": "LEAD", "5": "PRINCIPAL", "6": "EXECUTIVE"}
+        level_str = level_map.get(level_str, level_str)
+        
+    status_str = role.lifecycle_status.name if hasattr(role.lifecycle_status, "name") else str(role.lifecycle_status)
+    
     return RoleResponse(
         id=role.id,
         title=role.title,
         department=role.department,
-        level=role.level.value if hasattr(role.level, "value") else str(role.level),
+        level=level_str,
         capabilities=role.capabilities,
-        lifecycle_status=role.lifecycle_status.value if hasattr(role.lifecycle_status, "value") else str(role.lifecycle_status),
+        lifecycle_status=status_str,
         hierarchical_level=role.hierarchical_level,
     )
-
 
 @router.get("/", response_model=List[RoleResponse])
 async def list_roles(

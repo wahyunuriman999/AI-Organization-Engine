@@ -4,6 +4,7 @@
 # Copyright (c) 2024-2026 Wahyu Nur Iman. 
 # All rights reserved.
 # ==========================================
+import uuid
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from typing import List, Any
@@ -30,9 +31,9 @@ class AuditEngine:
         
     def log_action(self, actor: Any, action: str, target: Any, result: str, authority_used: str) -> AuditEntry:
         entry = AuditEntry(
-            id=f'audit_{len(self.entries)}',
+            id=str(uuid.uuid4()),
             timestamp=datetime.now(timezone.utc),
-            actor_id=getattr(actor, 'id', 'unknown'),
+            actor_id=getattr(actor, 'id', str(actor) if isinstance(actor, str) else 'unknown'),
             action=action,
             target=str(target),
             result=result,
@@ -42,13 +43,27 @@ class AuditEngine:
         return entry
         
     def log_decision(self, decision: Any, participants: List[Any], authority_used: str) -> AuditEntry:
-        return self.log_action(actor=participants[0] if participants else 'System', action='decision', target=decision, result='made', authority_used=authority_used)
+        actor_id = getattr(participants[0], 'id', str(participants[0])) if participants else 'System'
+        return self.log_action(
+            actor=actor_id,
+            action='decision',
+            target=getattr(decision, 'topic', str(decision)),
+            result='made',
+            authority_used=authority_used
+        )
         
     def get_audit_trail(self, entity_type: str, entity_id: str) -> List[AuditEntry]:
-        return self.entries
+        # Filter by target containing the entity_id
+        return [e for e in self.entries if entity_id in e.target]
         
     def get_trail_by_actor(self, role_id: str) -> List[AuditEntry]:
         return [e for e in self.entries if e.actor_id == role_id]
         
     def export_audit_report(self, project_id: str) -> AuditReport:
-        return AuditReport(project_id=project_id, entries=self.entries, summary=f'Total events: {len(self.entries)}')
+        # In memory, we just return all entries for now. In real persistence, we'd filter by project_id
+        project_entries = [e for e in self.entries if project_id in e.target] if self.entries else []
+        return AuditReport(
+            project_id=project_id,
+            entries=project_entries,
+            summary=f'Total events: {len(project_entries)}'
+        )
