@@ -43,7 +43,7 @@ def _formation_engine(request: Request) -> OrganizationFormationEngine:
         role_registry=role_reg,
         skill_registry=skill_reg,
         workforce_optimizer=WorkforceOptimizer(),
-        capability_engine=CapabilityEngine(role_registry=role_reg),
+        capability_engine=CapabilityEngine(llm_router=None),
     )
 
 

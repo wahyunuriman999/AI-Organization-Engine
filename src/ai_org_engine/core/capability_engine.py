@@ -44,7 +44,10 @@ class CapabilityEngine:
         """Uses LLM to extract required capabilities from project objective."""
         # Simulated LLM call for now
         prompt = f"Analyze capabilities for objective: {project.objective}"
-        response = await self.llm_router.generate(prompt)
+        if self.llm_router:
+            response = await self.llm_router.generate(prompt)
+        else:
+            response = "Simulated response"
         
         # Parsing logic simulated
         return CapabilityAnalysis(

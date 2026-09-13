@@ -151,3 +151,10 @@ Accountability Authority  — ownership (Engineering lead owns delivery)
 
 Proprietary and Confidential  
 Copyright (c) 2024-2026 Wahyu Nur Iman. All rights reserved.
+
+## Prompt Engineering (UI Integration)
+
+To make LLMs (like Antigravity or ChatGPT) visually behave like the Organization Engine in chat, use the official prompt template:
+- [prompts/system_prompt.md](prompts/system_prompt.md)
+
+This forces the LLM to output the ORG ENGINE dashboard and simulate the multi-agent 'War Room' dialogue before every action.
