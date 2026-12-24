@@ -46,6 +46,17 @@ jobs:
             --cov-report=xml \
             -q
 
+      - name: Verify CLI and build wheel
+        run: |
+          ai-org seed
+          ai-org roles search engineering
+          ai-org skills list
+          python -m pip wheel --no-deps . -w dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ai-org-wheel
+          path: dist/*.whl
+
       - name: Check coverage threshold
         env:
           PYTHONPATH: src

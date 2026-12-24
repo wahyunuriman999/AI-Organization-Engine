@@ -1,5 +1,7 @@
 # AI Organization Engine
 
+Install with `pip install .`. Try `ai-org roles search engineering`, then `ai-org run "Plan an API" -c system_design -c technical_strategy`. Use `ai-org status PROJECT_ID` to reopen the JSON plan under `~/.ai-org/plans`. Planning is local and does not execute the project or contact an LLM.
+
 ![AI Organization OS Hero Image](docs/images/hero.jpg)
 
 ```mermaid
