@@ -77,6 +77,7 @@ class WorkforceOptimizer:
         if project_context is None:
             project_context = {}
         
+        required_capabilities = list(dict.fromkeys(required_capabilities))
         risk_level = project_context.get('risk_level', 'MEDIUM')
         complexity = project_context.get('complexity', 'MEDIUM')
         
@@ -106,13 +107,6 @@ class WorkforceOptimizer:
                     best_score = score
             
             if best is None:
-                # No more candidates can cover any uncovered capability
-                for r in remaining:
-                    rejected.append(RejectedCandidate(
-                        role_id=r.id, role_title=r.title,
-                        reason='Does not cover any required capability',
-                        coverage_offered=0
-                    ))
                 break
             
             # Select this candidate
@@ -125,16 +119,6 @@ class WorkforceOptimizer:
             selected.append(best)
             uncovered -= newly_covered
             remaining.remove(best)
-        
-        # Record rejected candidates
-        for r in remaining:
-            role_caps = set(r.capabilities)
-            potential_coverage = len(role_caps & set(required_capabilities))
-            rejected.append(RejectedCandidate(
-                role_id=r.id, role_title=r.title,
-                reason='Already covered by selected roles',
-                coverage_offered=potential_coverage
-            ))
         
         # Phase 2: Authority Coverage
         authority_gaps = self._check_authority_coverage(selected)
@@ -171,6 +155,19 @@ class WorkforceOptimizer:
                             if not risk_gaps:
                                 break
         
+        # Authority and risk phases can promote previously unselected candidates.
+        selected_ids = {role.id for role in selected}
+        for role in sorted_candidates:
+            if role.id in selected_ids:
+                continue
+            offered = len(set(role.capabilities).intersection(required_capabilities))
+            rejected.append(RejectedCandidate(
+                role_id=role.id, role_title=role.title,
+                reason=('Already covered by selected roles' if offered
+                        else 'Does not cover any required capability'),
+                coverage_offered=offered,
+            ))
+
         # Select leadership
         leadership = None
         if selected:
